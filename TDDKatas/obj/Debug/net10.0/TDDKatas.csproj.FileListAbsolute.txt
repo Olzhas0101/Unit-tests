@@ -1,0 +1,11 @@
+C:\Users\VSAGIOL\Downloads\Unit Testing\TDDKatas\bin\Debug\net10.0\TDDKatas.deps.json
+C:\Users\VSAGIOL\Downloads\Unit Testing\TDDKatas\bin\Debug\net10.0\TDDKatas.dll
+C:\Users\VSAGIOL\Downloads\Unit Testing\TDDKatas\bin\Debug\net10.0\TDDKatas.pdb
+C:\Users\VSAGIOL\Downloads\Unit Testing\TDDKatas\obj\Debug\net10.0\TDDKatas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VSAGIOL\Downloads\Unit Testing\TDDKatas\obj\Debug\net10.0\TDDKatas.AssemblyInfoInputs.cache
+C:\Users\VSAGIOL\Downloads\Unit Testing\TDDKatas\obj\Debug\net10.0\TDDKatas.AssemblyInfo.cs
+C:\Users\VSAGIOL\Downloads\Unit Testing\TDDKatas\obj\Debug\net10.0\TDDKatas.csproj.CoreCompileInputs.cache
+C:\Users\VSAGIOL\Downloads\Unit Testing\TDDKatas\obj\Debug\net10.0\TDDKatas.dll
+C:\Users\VSAGIOL\Downloads\Unit Testing\TDDKatas\obj\Debug\net10.0\refint\TDDKatas.dll
+C:\Users\VSAGIOL\Downloads\Unit Testing\TDDKatas\obj\Debug\net10.0\TDDKatas.pdb
+C:\Users\VSAGIOL\Downloads\Unit Testing\TDDKatas\obj\Debug\net10.0\ref\TDDKatas.dll

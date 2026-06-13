@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34221.43
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TDDKatas", "TDDKatas.csproj", "{4E19C5AA-762B-44B8-A50C-CBA4DBDBA781}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TDDKatas.Tests", "..\TDDKatas.Tests\TDDKatas.Tests.csproj", "{68D65EBB-13EF-42CE-B03E-46E680C0B1FB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4E19C5AA-762B-44B8-A50C-CBA4DBDBA781}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E19C5AA-762B-44B8-A50C-CBA4DBDBA781}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E19C5AA-762B-44B8-A50C-CBA4DBDBA781}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E19C5AA-762B-44B8-A50C-CBA4DBDBA781}.Release|Any CPU.Build.0 = Release|Any CPU
+		{68D65EBB-13EF-42CE-B03E-46E680C0B1FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68D65EBB-13EF-42CE-B03E-46E680C0B1FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68D65EBB-13EF-42CE-B03E-46E680C0B1FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68D65EBB-13EF-42CE-B03E-46E680C0B1FB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FB0CE3C7-C820-41DC-8354-A77A2F3DD6AC}
+	EndGlobalSection
+EndGlobal
